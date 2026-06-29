@@ -1,0 +1,113 @@
+{
+  "services": [
+    {
+      "id": "website",
+      "title": "Website Development",
+      "description": "Pembuatan website profesional, responsif, dan SEO-friendly menggunakan teknologi modern seperti Next.js, React, dan TailwindCSS.",
+      "icon": "globe"
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile App Development",
+      "description": "Pengembangan aplikasi mobile cross-platform untuk iOS dan Android menggunakan React Native dan Flutter.",
+      "icon": "smartphone"
+    },
+    {
+      "id": "scraping",
+      "title": "Data Scraping",
+      "description": "Layanan pengumpulan data otomatis dari berbagai sumber web untuk kebutuhan analisis bisnis dan riset pasar.",
+      "icon": "database"
+    },
+    {
+      "id": "automation",
+      "title": "Automation",
+      "description": "Otomasi proses bisnis repetitif menggunakan script dan tool modern untuk meningkatkan efisiensi operasional.",
+      "icon": "zap"
+    }
+  ],
+  "portfolio": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "Platform e-commerce lengkap dengan sistem pembayaran dan manajemen inventory.",
+      "category": "Website",
+      "image": "/portfolio/ecommerce.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Financing Mobile App",
+      "description": "Aplikasi mobile untuk layanan pinjaman dan manajemen keuangan personal.",
+      "category": "Mobile App",
+      "image": "/portfolio/financing.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Market Research Dashboard",
+      "description": "Dashboard analitik untuk visualisasi data riset pasar dari berbagai sumber.",
+      "category": "Automation",
+      "image": "/portfolio/dashboard.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Real Estate Listings",
+      "description": "Sistem scraping data properti dari berbagai portal listing properti nasional.",
+      "category": "Data Scraping",
+      "image": "/portfolio/realestate.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Healthcare Booking App",
+      "description": "Aplikasi pemesanan jadwal dokter dan konsultasi kesehatan online.",
+      "category": "Mobile App",
+      "image": "/portfolio/healthcare.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Corporate Website",
+      "description": "Website korporat modern dengan CMS dan integrasi CRM.",
+      "category": "Website",
+      "image": "/portfolio/corporate.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Andi Pratama",
+      "role": "CEO, TechStart.id",
+      "feedback": "Codira membantu kami membangun platform e-commerce dari nol. Hasilnya luar biasa dan tepat waktu. Tim yang sangat profesional.",
+      "avatar": "/avatars/andi.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Sari Dewi",
+      "role": "Founder, HealthPlus",
+      "feedback": "Aplikasi mobile yang dibuat Codira sangat user-friendly dan membantu bisnis kami meningkatkan layanan kesehatan digital.",
+      "avatar": "/avatars/sari.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Budi Santoso",
+      "role": "CTO, DataVision",
+      "feedback": "Layanan data scraping dari Codira sangat akurat dan handal. Data yang kami butuhkan selalu tersedia tepat waktu.",
+      "avatar": "/avatars/budi.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Maya Putri",
+      "role": "Marketing Director, PropertiNet",
+      "feedback": "Website yang dibuat Codira sangat profesional dan membantu kami meningkatkan leads properti secara signifikan.",
+      "avatar": "/avatars/maya.jpg"
+    }
+  ],
+  "contact": {
+    "email": "hello@codira.id",
+    "phone": "+62 812-3456-7890",
+    "address": "Jl. Teknologi No. 123, Jakarta Selatan, Indonesia",
+    "social": {
+      "instagram": "https://instagram.com/codira.id",
+      "linkedin": "https://linkedin.com/company/codira",
+      "github": "https://github.com/codira",
+      "twitter": "https://twitter.com/codira_id"
+    }
+  }
+}
